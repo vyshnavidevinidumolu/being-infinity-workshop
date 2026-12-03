@@ -1,0 +1,10 @@
+const express = require("express");
+const app = express();
+const port = process.env.PORT || 3000;
+
+app.use(expree.static("frontend"));
+
+app.listen(port,function(){
+    console.log("Server is running on : https://localhost:"+port)
+
+})
