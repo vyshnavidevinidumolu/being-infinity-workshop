@@ -62,6 +62,40 @@ app.post("/api/users",function(req,res)
         })
 
 
+app.patch("/api/users/:id",function(req,res){
+    var id=Number(req.params.id);
+    var index=findid(id);
+    if(index==-1){
+        return res.status(404).json({"message":"user not found with id "+id});
+    }
+    var newUsers=
+    {
+        "name":req.body.name,
+        "gender":req.body.gender,
+        "image":req.body.image
+    }
+    if(req.body.name){
+        users[index].name=req.body.name;
+    }
+    if(req.body.gender){
+        users[index].gender=req.body.gender;
+    }
+    if(req.body.image){
+        users[index].image=req.body.image;
+    }
+    return res.status(200).json({"message":"user updated successfully", "updatedUser":users[index]});    
+
+})
+app.delete("/api/users/:id",function(req,res){
+    var id=Number(req.params.id);
+    var index=findid(id);
+    if(index==-1){
+        return res.status(404).json({"message":"user not found with id "+id});
+    }
+    users.splice(index,1);
+    return res.status(200).json({"message":"user deleted successfully"});
+})
+
 
 app.listen(port,function()
 {
