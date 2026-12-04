@@ -1,6 +1,8 @@
 
 
-
+body{
+    margin: 0;
+}
 .card{
     border-style: solid;
     border-width: 2px;
@@ -28,5 +30,30 @@
 .card button:hover{
     background-color: blue;
     cursor:pointer;
+   
+}
+.navbar{
+    
+   text-align: center;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 25px;
+    color: black;
+    background-color: rgba(255, 166, 0, 0.897);
+    padding: 25px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.navbar a:hover{
+    background-color: red;
+
+
+}
+
+.navbar a{
+
+    padding: 10px;
+    text-decoration: none;
+    color: black;
    
 }
