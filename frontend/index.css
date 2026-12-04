@@ -44,7 +44,7 @@ body{
     padding:10px;
 }
 .navbar a:hover{
-    background-color:blue;
+    background-color:rgb(187, 186, 206);
     color:white;
     border-radius:10px;
 }
